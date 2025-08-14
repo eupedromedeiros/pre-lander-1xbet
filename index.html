@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Bônus Exclusivo 1xBet</title>
+<style>
+    body { font-family: Arial, sans-serif; margin: 0; background: #0d0d0d; color: white; text-align: center; }
+    header { background: #1a1a1a; padding: 15px; font-size: 20px; font-weight: bold; }
+    .bonus { font-size: 28px; margin: 20px 0; color: #00ff6a; }
+    .timer { font-size: 24px; margin-top: 10px; color: red; font-weight: bold; }
+    .cta { background: #00ff6a; padding: 15px; font-size: 20px; font-weight: bold; margin: 20px auto; width: 80%; border-radius: 8px; color: black; text-decoration: none; display: block; }
+    img { max-width: 100%; border-radius: 10px; margin-top: 15px; }
+    footer { font-size: 12px; padding: 15px; color: #aaa; }
+</style>
+<script>
+    function startTimer(duration, display) {
+        let timer = duration, minutes, seconds;
+        setInterval(function () {
+            minutes = parseInt(timer / 60, 10);
+            seconds = parseInt(timer % 60, 10);
+            minutes = minutes < 10 ? "0" + minutes : minutes;
+            seconds = seconds < 10 ? "0" + seconds : seconds;
+            display.textContent = minutes + ":" + seconds;
+            if (--timer < 0) {
+                timer = duration;
+            }
+        }, 1000);
+    }
+    window.onload = function () {
+        let fiveMinutes = 60 * 5, display = document.querySelector('#time');
+        startTimer(fiveMinutes, display);
+    };
+</script>
+</head>
+<body>
+
+<header>🎯 Oferta Limitada da 1xBet!</header>
+
+<img src="bonus-banner.jpg" alt="Bônus 1xBet">
+
+<div class="bonus">Receba até R$ 1.200 de Bônus no Primeiro Depósito!</div>
+
+<p>O bônus expira em: <span id="time" class="timer">05:00</span></p>
+
+<a href="https://refpa58144.com/L?tag=d_4645810m_1599c_&site=4645810&ad=1599" class="cta">Garantir Meu Bônus Agora</a>
+
+<footer>18+ | Jogue com responsabilidade | Aplicam-se Termos e Condições</footer>
+
+</body>
+</html>
